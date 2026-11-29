@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "📱 Run SnapCode FX (App Window)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "🌐 Run for Mobile & Other Laptops (Wi-Fi / LAN)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_mobile_web.py",
+            "console": "integratedTerminal"
+        }
+    ]
+}
